@@ -1,0 +1,11 @@
+mapscripts FortreeBasin_MapScripts {
+
+}
+
+script FortreeBasin_Cumple {
+	lock
+	faceplayer
+	msgbox("Feliz cumple negro")
+	release
+	end
+}

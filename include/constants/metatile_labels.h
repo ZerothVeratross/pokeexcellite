@@ -1021,8 +1021,13 @@
 #define METATILE_TrickHousePuzzle_Stairs_Down                 0x20B
 
 // gTileset_Underwater
-#define METATILE_Underwater_FloorShadow  0x228
-#define METATILE_Underwater_RockWall     0x21E
+#define METATILE_Underwater_FloorShadow                          0x228
+#define METATILE_Underwater_RockWall                             0x21E
+#define METATILE_Underwater_UnderwaterTunnelEntranceFloor        0x2F9
+#define METATILE_Underwater_UnderwaterTunnelEntranceRoof         0x2F1
+#define METATILE_Underwater_UnderwaterTunnelExit                 0x2F3
+#define METATILE_Underwater_UnderwaterTunnelMain                 0x2FB
+#define METATILE_Underwater_UnderwaterTunnelRightWallNextToExit  0x2F4
 
 // gTileset_VermilionCity
 #define METATILE_VermilionCity_Door        0x29E

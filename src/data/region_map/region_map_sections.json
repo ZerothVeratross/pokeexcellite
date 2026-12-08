@@ -1634,6 +1634,14 @@
       "y": 1,
       "width": 1,
       "height": 5
+    },
+    {
+      "id": "MAPSEC_FORTREE_SIPHON",
+      "name": "FORTREE SIPHON",
+      "x": 12,
+      "y": 1,
+      "width": 1,
+      "height": 5
     }
   ]
 }
